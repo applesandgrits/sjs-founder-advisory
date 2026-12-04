@@ -28,8 +28,9 @@ project path and at the root of a custom domain.
    sign-off:
    - `about/`: the second paragraph ("the companies that struggled rarely failed
      on the product…"), and the photo note "usually outside, if I can be".
-   - `still-life/`: the hero line, the Authentic Relating description, the
-     meditation heading, and the one-line essay summaries.
+   - `still-life/`: the Authentic Relating description, the meditation heading,
+     and the one-line essay summaries. (The hero, the list of practices and
+     the Rilke line come from Steph's Instagram.)
    - `index.html`: the contact line "I read every note."
 3. **Medium.** Featured essays all come from The Steph Press on WordPress.
    Medium posts were not reviewed.

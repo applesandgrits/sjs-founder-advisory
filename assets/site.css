@@ -143,6 +143,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .prose{display:grid;gap:18px;max-width:62ch}
 .prose p{color:var(--ink-2)}
 
+/* pull quote (Still Life) */
+.quote{border-top:1px solid var(--rule);background:var(--moss-tint)}
+.quote .wrap{padding-block:clamp(56px,8vw,104px)}
+.quote figure{margin:0 auto;max-width:780px;display:grid;gap:22px;justify-items:center;text-align:center}
+.quote blockquote{margin:0}
+.quote blockquote p{font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.22;letter-spacing:-.01em;color:var(--moss-text);text-wrap:balance}
+.quote figcaption{color:var(--moss-text)}
+
 /* soon */
 .soon{display:grid;gap:16px;padding:clamp(28px,4vw,48px);border:1px dashed var(--rule-2);border-radius:8px;max-width:760px}
 
