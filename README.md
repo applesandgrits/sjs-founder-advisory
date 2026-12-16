@@ -71,7 +71,7 @@ WordPress first, then:
 | `index.html`, `advisory/`, `still-life/`, `about/`, `contact/` | The five pages |
 | `assets/site.css` | Shared design: colours, type, components |
 | `fonts.css` + `fonts/` | Self-hosted Archivo (variable, with width axis) and Instrument Serif |
-| `photos/` | Portraits and event photos (owned by Steph) |
+| `photos/` | Steph's own photos: portraits, workshops and places. Keep her face in no more than a third of the photos shown. Not yet used: the cloister, mural, panel and audience shots |
 | `logos/` | NYU Stern Berkley Center, AdmitSee, Pioneer Fund, The SJS Collective (not used on the pages right now) |
 | `og-home.png`, `og.png`, `og-still-life.png` | 1200×630 link previews for home, Advisory, Still Life |
 | `favicon.svg` | Tab icon |
@@ -92,7 +92,8 @@ Option 3, "Evening Garden": dusk, after the workshop.
   weight, each with one lit gold dot: stacked bars (Advisory), sun on the horizon
   (Still Life), overlapping circles (relating), lines (writing), rings (meditation).
 - **Photos:** full-bleed, faded into the night colour so text sits on dark, never
-  on a face.
+  on a face. Mostly places (the arch window, the yoga deck, trails, water); Steph's
+  face appears in no more than a third of them. Only photos Steph owns.
 - **Naming:** "Steph Shyu" everywhere visible; "Stephanie Shyu" in page titles and
   structured data so search connects the two.
 
