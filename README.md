@@ -4,10 +4,11 @@ Personal site for Steph Shyu (Stephanie Shyu): one home page with two halves.
 
 | Path | Page | Theme |
 |------|------|-------|
-| `/` | Home: who Steph is, both halves, ventures, selected writing | Ink |
-| `/advisory/` | SJS Founder Advisory and the Founder Clarity Sprint | Plum |
-| `/still-life/` | Still Life: Authentic Relating, writing, meditation (2027) | Moss |
-| `/about/` | Story and career path | Ink |
+| `/` | Home: who Steph is, both halves, ventures, selected writing | Gold |
+| `/advisory/` | SJS Founder Advisory, the Founder Clarity Sprint, pricing, program design | Dusk plum |
+| `/still-life/` | Still Life: Authentic Relating, writing, meditation (2027) | Sage |
+| `/about/` | Story and career path | Gold |
+| `/contact/` | How to get in touch, by audience | Gold |
 
 Static HTML. No build step, no dependencies, no framework. Served by GitHub Pages
 from the `main` branch.
@@ -28,9 +29,14 @@ project path and at the root of a custom domain.
    sign-off:
    - `about/`: the second paragraph ("the companies that struggled rarely failed
      on the product…"), and the photo note "usually outside, if I can be".
-   - `still-life/`: the hero line, the Authentic Relating description, the
-     meditation heading, and the one-line essay summaries.
-   - `index.html`: the contact line "I read every note."
+   - `still-life/`: the Authentic Relating description, the meditation heading,
+     and the one-line essay summaries. (The hero, the list of practices and
+     the Rilke line come from Steph's Instagram.)
+   - `contact/`: the line about what to write in about.
+   - `advisory/`: the Clarity Sprint is shortened from the earlier page (the full
+     prework questions, the add-on session details and the logo strip were cut).
+     The earlier version is in git history at commit `7ea75cc` if you want any
+     of it back.
 3. **Medium.** Featured essays all come from The Steph Press on WordPress.
    Medium posts were not reviewed.
 
@@ -62,33 +68,31 @@ WordPress first, then:
 
 | File | Purpose |
 |------|---------|
-| `index.html`, `advisory/`, `still-life/`, `about/` | The four pages |
-| `assets/site.css` | Shared design system: tokens, three themes, components |
-| `fonts.css` + `fonts/` | Self-hosted Newsreader, Archivo, IBM Plex Mono, La Belle Aurore |
+| `index.html`, `advisory/`, `still-life/`, `about/`, `contact/` | The five pages |
+| `assets/site.css` | Shared design: colours, type, components |
+| `fonts.css` + `fonts/` | Self-hosted Archivo (variable, with width axis) and Instrument Serif |
 | `photos/` | Portraits and event photos (owned by Steph) |
-| `logos/` | NYU Stern Berkley Center, AdmitSee, Pioneer Fund, The SJS Collective |
+| `logos/` | NYU Stern Berkley Center, AdmitSee, Pioneer Fund, The SJS Collective (not used on the pages right now) |
 | `og-home.png`, `og.png`, `og-still-life.png` | 1200×630 link previews for home, Advisory, Still Life |
 | `favicon.svg` | Tab icon |
 | `404.html` | Not-found page; sets its own base so it works at any depth |
 | `robots.txt`, `sitemap.xml` | Search indexing |
 | `.nojekyll` | Tells Pages to serve files as-is |
 
-The advisory page still carries its original inline styles, recoloured to plum.
-It loads `assets/site.css` only for the slim family bar at the top. Moving its
-markup onto the shared classes is a good follow-up.
-
 ## Design system
 
-- **Base (every page):** paper `#F7F3ED`, ink `#16130F`, rule `#E2DACE`, sand `#EDE6DB`.
-- **Advisory:** plum `#74325C`, text-safe `#5F2849`, tint `#EEDFE7`. Precise, upright
-  Newsreader, 4px corners.
-- **Still Life:** moss `#4B5B34`, text-safe `#3C4A2A`, tint `#E3E6D6`, paper
-  `#F5F3EA`. Italic Newsreader, round pills, more space.
-- **Home and About:** ink only, so neither half dominates.
-- **Type:** Newsreader (display), Archivo (body), IBM Plex Mono (labels and facts),
-  La Belle Aurore (one handwritten margin note per screen).
-- **Photos:** natural light, subject to one side, no text over faces. The studio
-  portrait stays on the Advisory side.
+Option 3, "Evening Garden": dusk, after the workshop.
+
+- **Colour:** night `#11140E`, deep `#181D14`, rule `#2E3528`, linen text `#EFE8DA`.
+  Lamplight gold `#E3B661` for buttons and the one thing to look at. Dusk plum
+  `#D9A6C6` marks Advisory, sage `#A8BC8B` marks Still Life. Dark in every theme.
+- **Type:** Archivo Expanded (width 125, weight 700–800) in capitals for names and
+  headings; Instrument Serif italic for the human voice; Archivo for reading.
+- **Mark and glyphs:** a light bulb on a thread. Geometric line glyphs, one stroke
+  weight, each with one lit gold dot: stacked bars (Advisory), sun on the horizon
+  (Still Life), overlapping circles (relating), lines (writing), rings (meditation).
+- **Photos:** full-bleed, faded into the night colour so text sits on dark, never
+  on a face.
 - **Naming:** "Steph Shyu" everywhere visible; "Stephanie Shyu" in page titles and
   structured data so search connects the two.
 
