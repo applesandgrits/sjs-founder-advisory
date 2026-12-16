@@ -45,7 +45,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 /* ---------- header ---------- */
 .site-head{position:sticky;top:0;z-index:20;background:var(--page);border-bottom:1px solid var(--rule)}
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;min-height:84px;flex-wrap:wrap;padding-block:12px}
-.wordmark{font-family:var(--display);font-size:1.6rem;font-weight:500;letter-spacing:-.012em;color:var(--ink);text-decoration:none;line-height:1}
+.wordmark{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-size:1.6rem;font-weight:500;letter-spacing:-.012em;color:var(--ink);text-decoration:none;line-height:1}
 .nav{display:flex;align-items:center;gap:6px 26px;flex-wrap:wrap}
 .nav a{font-size:.94rem;color:var(--ink-2);text-decoration:none;padding:4px 0}
 .nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
@@ -190,3 +190,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
   .btn{white-space:normal}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- arch: the mark and the photo frame ---------- */
+.wordmark .mark{width:30px;height:30px;flex:none}
+.wordmark .mark .outer{stroke:var(--plum)} .t-still .wordmark .mark .outer{stroke:var(--moss)}
+.wordmark .mark .inner,.wordmark .mark .ground{stroke:var(--ink)}
+.hero figure img,.offer figure.tall img{border-radius:50% 50% 4px 4px / 40% 40% 4px 4px}
+.hero figure::before{content:"";position:absolute;inset:-12px;border:1.5px solid var(--plum);border-radius:50% 50% 8px 8px / 40% 40% 8px 8px;pointer-events:none;opacity:.55}
+.t-still .hero figure::before{border-color:var(--moss)}
+.hero figure .hand{z-index:1}
