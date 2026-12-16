@@ -71,7 +71,7 @@ WordPress first, then:
 | `index.html`, `advisory/`, `still-life/`, `about/`, `contact/` | The five pages |
 | `assets/site.css` | Shared design: colours, type, components |
 | `fonts.css` + `fonts/` | Self-hosted Archivo (variable, with width axis) and Instrument Serif |
-| `photos/` | Steph's own photos: portraits, workshops and places. Keep her face in no more than a third of the photos shown. Not yet used: the cloister, mural, panel and audience shots |
+| `photos/` | Steph's own photos: portraits, workshops and places. Keep her face in no more than a third of the photos shown. Not yet used: the cloister, mural, panel, audience, palm-pond-wide and studio-adjacent shots |
 | `logos/` | NYU Stern Berkley Center, AdmitSee, Pioneer Fund, The SJS Collective (not used on the pages right now) |
 | `og-home.png`, `og.png`, `og-still-life.png` | 1200×630 link previews for home, Advisory, Still Life |
 | `favicon.svg` | Tab icon |
